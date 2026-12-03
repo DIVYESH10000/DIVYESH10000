@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Divyesh Pandey 👋
 
-<!--
-**DIVYESH10000/DIVYESH10000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Java Backend Developer | Java | Spring Boot | REST APIs
 
-Here are some ideas to get you started:
+I'm focused on backend development with Java and Spring Boot. I enjoy understanding how backend applications work, building REST APIs, and working with relational databases.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+
+- **Programming Language:** Java
+- **Backend:** Spring Boot, Spring Framework, REST APIs
+- **Persistence:** Spring Data JPA, Hibernate, JDBC
+- **Databases:** PostgreSQL, H2, SQL
+- **Core Concepts:** Object-Oriented Programming, Collections, Exception Handling, Multithreading, Data Structures and Algorithms
+- **Tools:** Git, GitHub, Maven, IntelliJ IDEA, Postman
+
+### What I'm Working On
+
+- Building backend applications using Java and Spring Boot.
+- Developing REST APIs and integrating relational databases.
+- Strengthening my understanding of backend architecture and software development fundamentals.
+
+### Connect With Me
+
+- **LinkedIn:** https://www.linkedin.com/in/divyesh10000
+- **GitHub:** https://github.com/DIVYESH10000
